@@ -1,3 +1,5 @@
+> **Discontinued:** this is PowMCP's contribution fork, archived for history. PowMCP's hosted service was discontinued on 2026-12-08.
+
 # 🐳 Official Docker MCP Registry
 
 Welcome to the Official Docker MCP (Model Context Protocol) Registry! This repository serves as a curated catalog of MCP servers that can be easily discovered, deployed, and integrated with any MCP Client and compatible with Docker tooling. 
